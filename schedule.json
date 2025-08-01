@@ -1,0 +1,10 @@
+[
+  {
+    "candidateName": "Kavya",
+    "assessmentId": "A110",
+    "email": "Kavya@gmail.com",
+    "score": 92,
+    "reportUrl": "http://localhost:3000/api/assessments/schedule/A101",
+    "status": "completed"
+  }
+]
